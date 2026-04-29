@@ -88,8 +88,8 @@
     rec.onresult = (e) => {
       let interim = '';
       for (let i = e.resultIndex; i < e.results.length; i++) {
-        if (e.results[i].isFinal) finalText += e.results[i].transcript + ' ';
-        else interim = e.results[i].transcript;
+        if (e.results[i].isFinal) finalText += e.results[i][0].transcript + ' ';
+        else interim = e.results[i][0].transcript;
       }
       setTranscript((finalText + interim).trim());
     };
